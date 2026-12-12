@@ -223,4 +223,44 @@ form button {
 form button:hover {
     background-color: #065f63;
 }
+
+.form-container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+    color: #102f50;
+    margin-bottom: 15px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #b8cdd6;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    outline: none;
+    border-color: #087e83;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #087e83;
+}
+
 /*About Us*/

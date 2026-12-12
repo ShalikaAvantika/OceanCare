@@ -1,19 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ocean Pollution - OceanCare</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="stylepollution.css">
 </head>
+
 <body>
 
-<<<<<<< HEAD
-    
-=======
-    <!-- Header / Navigation -->
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
     <header>
         <h1>OceanCare</h1>
         <nav>
@@ -25,42 +23,24 @@
         </nav>
     </header>
 
-<<<<<<< HEAD
     <main class="container">
 
-=======
-    <!-- Main Content -->
-    <main class="container">
-
-        <!-- Page Title -->
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
         <div class="pollution-title">
             <h2>Ocean Pollution</h2>
             <p>Learn about the types of ocean pollution and their effects on the environment.</p>
         </div>
 
-<<<<<<< HEAD
-         <div class="pollution-box box-bg"></div>
-=======
-        <!-- 1. Definition -->
         <div class="pollution-box box-bg"></div>
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
+
         <div class="box-overlay">
             <h3>What Is Ocean Pollution?</h3>
             <p>Ocean pollution occurs when harmful substances, such as waste, plastic litter, and chemicals, enter the ocean due to human activities. About 80% of ocean pollution comes from land-based sources.</p>
         </div>
 
-<<<<<<< HEAD
-        <h3 class="sub-title">Jenis-Jenis Polusi Laut</h3>
-        <div class="pollution-grid">
-
-=======
-        <!-- 2. Types of Pollution -->
         <h3 class="sub-title">Types of Ocean Pollution</h3>
+
         <div class="pollution-grid">
 
-            <!-- Card 1: Plastic Waste -->
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
             <div class="card card-bg card-plastics">
                 <div class="card-overlay">
                     <h4>Plastic Waste</h4>
@@ -68,11 +48,6 @@
                 </div>
             </div>
 
-<<<<<<< HEAD
-            
-=======
-            <!-- Card 2: Chemical Waste -->
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
             <div class="card card-bg card-kimia">
                 <div class="card-overlay">
                     <h4>Chemical Waste</h4>
@@ -80,10 +55,6 @@
                 </div>
             </div>
 
-<<<<<<< HEAD
-=======
-            <!-- Card 3: Oil Spills -->
->>>>>>> 3e94c8226bd59f44f82d71c1398249bba2ee7b06
             <div class="card card-bg card-oil">
                 <div class="card-overlay">
                     <h4>Oil Spills</h4>
@@ -93,14 +64,48 @@
 
         </div>
 
+
+<!-- Feedback Form -->
+<section class="form-container">
+    <h2>Share Your Feedback</h2>
+    <p>We would love to hear your thoughts about ocean pollution.</p>
+
+    <form id="feedback-form">
+
+        <label for="feedback-name">Full Name</label>
+        <input type="text" id="feedback-name" required>
+
+        <label for="feedback-rating">Rate Our Website</label>
+        <select id="feedback-rating" required>
+            <option value="">Choose a rating</option>
+            <option value="Excellent">Excellent</option>
+            <option value="Good">Good</option>
+            <option value="Average">Average</option>
+        </select>
+
+        <p id="rating-message"></p>
+
+        <label for="feedback-text">Your Feedback</label>
+        <textarea id="feedback-text" rows="4" required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="feedback-thank-you" class="form-message" style="display:none;">
+        Thank you for sharing your feedback!
+    </p>
+</section>
+
     </main>
 
-    
     <footer>
         <h3>OceanCare</h3>
         <p>Every small action makes a difference.</p>
-        <p>© 2026 OceanCare</p>
+        <p>&copy; 2026 OceanCare</p>
     </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
